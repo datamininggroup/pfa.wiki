@@ -63,7 +63,7 @@ The format is:
 
 ## Style
 
-Follow the [style guide](https://github.com/uc-cdis/cdis-wiki/wiki/PlanX-Style-Guide).
+Follow the [style guide](https://github.com/datamininggroup/pfa/wiki/Style-Guide).
 
 ## Review
 
