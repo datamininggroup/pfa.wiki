@@ -55,4 +55,5 @@ Upon approval, the working branch for the issue is merged or added to the approp
 
 When all issues associated with a particular (target) version are closed, that version is ready to be released and made publicly available as the new standard. The release manager has to perform the following tasks:
 
+* Approve any changes made to the PFA specification (see [Managing the Specification](https://github.com/datamininggroup/pfa/wiki/Managing-the-Specification)).
 * ???
