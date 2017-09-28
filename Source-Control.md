@@ -1,5 +1,3 @@
-Source Control
-
 We are using GitHub for maintaining issues and specification for PFA, along with branches for approved resolutions and working proposals. We maintain two kinds of branches:
 
 Master Branch
