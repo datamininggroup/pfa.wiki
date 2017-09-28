@@ -4,7 +4,7 @@ The PFA working group will nominate a release manager to review and track issues
 
 ## Version control
 
-The DMG will use feature branch workflow for development workflow, with release process following [this post](http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow). 
+The PFA Working Group will use feature branch workflow for development workflow, with release process following [this post](http://endoflineblog.com/oneflow-a-git-branching-model-and-workflow). 
 1. Developer A creates a feature/fix/chore/doc branch, do development there.
 
 2. Feature completed, make a pull request, developer A should also squash redundant commits before merge. If this pr is created for a github issue, you should create the pr with [resolve issue #XX](https://github.com/blog/1506-closing-issues-via-pull-requests) in the description.
