@@ -66,10 +66,6 @@ The format is:
   - First letter not capitalized
   - No period at the end
 
-## Style
-
-Follow the [style guide](https://github.com/datamininggroup/pfa/wiki/Style-Guide).
-
 ## Review
 
 An issue is only considered finished if it's merged. So leave enough time for review and 1~2 iteration of further developments after review. 
